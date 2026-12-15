@@ -1,0 +1,7 @@
+# Verification on December 15, 2026
+
+The universal Release build compiled for arm64 and x86_64, passed local ad hoc signature verification and launched on an Apple silicon Mac. The native library displayed the new shortcuts and the 50-image history limit. The included comparison sample opened, switched between Wipe and Difference, and reported a change of 16.90%. Screen recording access was left unchanged. Camera, microphone, live capture and recording were not tested on the desktop.
+
+A separate build using the dependency sources and Build.sh included here passed all 133 focused tests. This includes 10 Framewell tests and checks for history transactions, history retention, annotation geometry and persistence, localization files, build configuration and scroll frame analysis. The OCR search tests use supplied recognized text to check matching, persistence and revision invalidation.
+
+An earlier run of the full inherited suite in the restricted build environment had 784 tests pass, 101 fail and 3 skip. The offline display name and source-tree layout were corrected and those checks passed in the focused rerun. Other failures included media writing and export, Vision OCR, Core Image effects, clipboard and keyboard tests. Some macOS services were unavailable in the test process, which reported no screens. The remaining failures have not all been attributed or resolved. The full suite was not rerun after the focused fixes. This is a local development build, without Apple notarization.

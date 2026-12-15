@@ -1,0 +1,6 @@
+*.sh text eol=lf
+*.png binary
+libwebp/** linguist-vendored
+swiftwebp/** linguist-vendored
+docs/benchmark/*.csv linguist-generated
+docs/benchmark/report.html linguist-generated

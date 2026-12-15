@@ -1,0 +1,12 @@
+suite,test,app,n,median_ms,p95_ms
+extra,diff,Framewell,18,62.12056249999999,64.78524999999999
+extra,batch_jpeg,Framewell,18,156.81095849999997,164.718416
+extra,batch_png,Framewell,18,2.113708,2.5808329999999997
+extra,batch_pdf,Framewell,18,461.527896,625.2976249999999
+extra,search50,Framewell,18,0.9259165,1.277083
+extra,history_library,Framewell,18,65.1792505,67.64958399999999
+observer,history_library,Framewell,40,65.378896,66.76091699999999
+observer,history,Framewell,40,63.289978999999995,64.811375
+full,limit_10,MacShot,30,64.3084585,66.455125
+full,limit_10,Framewell,30,64.038062,64.880833
+full,limit_50,Framewell,30,65.133854,65.816375

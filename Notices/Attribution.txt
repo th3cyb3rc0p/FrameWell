@@ -1,0 +1,13 @@
+Framewell 1.0.0, modified 2026-12-15
+An independent derivative of macshot by sw33tLie and contributors, GPL version 3.
+https://github.com/sw33tLie/macshot/tree/v4.4.0
+Base commit 6370d0d23da3f5f73bc8074624a424a7102fcfa6
+
+Changes include a local library, OCR search, labels, favorites, batch export, image comparison, original artwork, distinct hotkeys, independent app identity and deferred screen permission. Cloud upload features and Sparkle updates are disabled. See the accompanying Framewell source archive for code and build scripts. No warranty is provided.
+
+Swift-WebP 0.5.0 by Satoshi Namai (MIT)
+https://github.com/ainame/Swift-WebP/tree/3f5895711566ee862e7cff7694867c6f77adf452
+
+libwebp 1.5.0 by Google and contributors (BSD)
+https://github.com/webmproject/libwebp/tree/a4d7a715337ded4451fec90ff8ce79728e04126c
+Headers via SDWebImage/libwebp-Xcode at 0d60654eeefd5d7d2bef3835804892c40225e8b2
